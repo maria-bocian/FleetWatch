@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Database & backups
+fleet_data.db
+fleet_backup.json
+
+# Config with secrets
+.env
+
+# OS
+Thumbs.db
+.DS_Store
